@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "ui-bug-repro",
+    "slug": "ui-bug-repro",
+    "version": "1.0.0",
+    "scheme": "ui-bug-repro",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.uibugrepro"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.example.uibugrepro"
+    },
+    "plugins": ["expo-router"]
+  }
+}
